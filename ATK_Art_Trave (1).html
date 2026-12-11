@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ATK Art & Travel - Kết nối tranh vẽ học sinh, sản phẩm địa phương và trải nghiệm ATK Định Hóa.">
+<title>ATK Art & Travel | Chạm vào bản sắc</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+:root{--green:#214d39;--green2:#2f684b;--cream:#f7f5ee;--gold:#c99b52;--ink:#26342c;--muted:#68736b;--line:#e6e4da;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:15px/1.65 'Be Vietnam Pro',Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}.topline{background:var(--green);color:#e8eee9;text-align:center;padding:7px 12px;font-size:12px}.header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}.headrow{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px}.logo{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;border:2px solid #d8c39b}.brand strong{display:block;letter-spacing:1.2px;color:var(--green);font-size:16px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}.nav{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:700}.nav a:hover{color:var(--gold)}.head-actions{display:flex;align-items:center;gap:9px}.iconbtn,.menu{border:1px solid var(--line);background:#fff;border-radius:30px;padding:9px 13px}.menu{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:7px;background:var(--green);color:white;padding:12px 18px;font-weight:700;font-size:13px}.btn:hover{background:var(--green2)}.btn.outline{background:transparent;border:1px solid #fff;color:#fff}.btn.light{background:#edf2eb;color:var(--green)}.hero{min-height:490px;background:linear-gradient(90deg,rgba(15,43,30,.88),rgba(15,43,30,.25)),url('assets/atk-hero-4k.jpg') center/cover;display:flex;align-items:center;color:white}.hero-content{max-width:650px;padding:70px 0}.eyebrow{font-size:11px;letter-spacing:3px;color:#e7c88e;font-weight:700}.hero h1{font:700 clamp(38px,6vw,66px)/1.08 'Be Vietnam Pro',Arial,sans-serif;margin:18px 0}.hero p{max-width:550px;color:#f1f2ed;font-size:16px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:25px 0;border-bottom:1px solid var(--line);text-align:center}.stats strong{display:block;color:var(--green);font:700 28px 'Be Vietnam Pro',Arial,sans-serif}.stats span{font-size:11px;color:var(--muted)}section{padding:65px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}.section-head h2{font:700 clamp(26px,4vw,36px) 'Be Vietnam Pro',Arial,sans-serif;color:var(--green);margin:5px 0}.section-head p{margin:0;color:var(--muted);font-size:13px}.eyebrow.dark{color:#a77934}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{border:1px solid var(--line);border-radius:30px;background:#fff;padding:8px 15px;font-size:12px}.filter.active{background:var(--green);color:#fff;border-color:var(--green)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}.card img{width:100%;height:205px;object-fit:cover;background:var(--cream)}.card-body{padding:15px;display:flex;flex-direction:column;flex:1}.tag{display:inline-block;align-self:flex-start;border-radius:20px;background:#edf3eb;color:var(--green2);padding:4px 9px;font-size:10px;font-weight:700}.card h3{font:700 18px 'Be Vietnam Pro',Arial,sans-serif;margin:10px 0 5px}.card p{color:var(--muted);font-size:12px;margin:0 0 12px}.card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}.price{font-weight:800;color:var(--green)}.smallbtn{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:6px;padding:8px 11px;font-size:11px;font-weight:700}.smallbtn:hover{background:var(--green);color:white}.art-note{background:var(--cream);border-radius:12px;padding:20px;margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.art-note p{margin:4px 0 0;color:var(--muted);font-size:12px}.local-bg{background:#faf9f5}.story{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}.story img{width:100%;height:330px;object-fit:cover;border-radius:13px}.story h2{font:700 34px 'Be Vietnam Pro',Arial,sans-serif;color:var(--green);margin:8px 0}.story p{color:var(--muted)}.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.how{padding:22px;border:1px solid var(--line);border-radius:10px}.how b{color:var(--green);font:700 20px 'Be Vietnam Pro',Arial,sans-serif}.how h3{font-size:15px}.how p{font-size:12px;color:var(--muted)}.banner{background:var(--green);color:white;border-radius:14px;padding:38px;text-align:center}.banner h2{font:700 30px 'Be Vietnam Pro',Arial,sans-serif;margin:0 0 8px}.banner p{color:#e1e9e2;font-size:13px}.footer{background:#183829;color:#e7eee8;padding:42px 0 20px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footer p,.footer a{font-size:12px;color:#c6d2c9}.footer h4{margin:0 0 12px}.copyright{border-top:1px solid #ffffff2b;margin-top:25px;padding-top:15px;color:#aebdb2;font-size:11px}.admin-link{display:inline-block;color:#c6d2c9;font-size:11px;text-decoration:underline;text-underline-offset:3px;opacity:.8}.admin-link:hover{color:#e7c88e;opacity:1}.modal-back{position:fixed;inset:0;background:#101b16aa;z-index:50;display:none;align-items:center;justify-content:center;padding:15px}.modal-back.show{display:flex}.modal{background:white;border-radius:14px;width:min(680px,100%);max-height:92vh;overflow:auto;padding:23px}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modal-head h2{font:700 25px 'Be Vietnam Pro',Arial,sans-serif;color:var(--green);margin:0}.close{border:0;background:#f1f1ed;border-radius:50%;width:34px;height:34px;font-size:20px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700}.field input,.field select,.field textarea{width:100%;border:1px solid #d9ddd7;border-radius:7px;padding:11px;background:white}.field textarea{min-height:75px;resize:vertical}.hint{font-size:11px;color:var(--muted)}.paybox{background:#f5f7f2;border-radius:9px;padding:13px;font-size:12px;margin:13px 0}.cartline{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}.cartqty{display:flex;align-items:center;gap:7px}.cartqty button{border:1px solid var(--line);background:white;border-radius:5px;width:25px;height:25px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#183829;color:white;padding:12px 18px;border-radius:8px;z-index:80;display:none;font-size:13px;max-width:90%;text-align:center}.empty{padding:25px;text-align:center;color:var(--muted)}.hide{display:none!important}
+@media(max-width:800px){.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open{display:flex}.menu{display:block}.head-actions .desktop{display:none}.grid{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}.story img{height:250px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+@media(max-width:520px){.hero{min-height:440px}.hero-content{padding:55px 0}.hero p{font-size:14px}.stats strong{font-size:23px}.stats span{font-size:9px}.grid{gap:10px}.card img{height:145px}.card-body{padding:11px}.card h3{font-size:15px}.card p{font-size:11px}.card-foot{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}.art-note{align-items:flex-start;flex-direction:column}.how-grid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}section{padding:45px 0}}
+
+/* ===== TỐI ƯU GIAO DIỆN THIẾT BỊ DI ĐỘNG ===== */
+img{max-width:100%}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+@media(max-width:800px){
+  .wrap{width:min(100% - 32px,680px)}
+  .headrow{height:auto;min-height:68px;gap:10px;padding:9px 0}
+  .brand{min-width:0;gap:8px}
+  .logo{width:40px;height:40px;flex:0 0 40px}
+  .brand strong{font-size:13px;letter-spacing:.7px}
+  .brand small{font-size:8px;letter-spacing:1.2px}
+  .head-actions{margin-left:auto}
+  .menu{min-width:42px;min-height:42px;padding:8px 11px}
+  .nav{top:100%;max-height:calc(100vh - 70px);overflow-y:auto;gap:0;padding:8px 16px;box-shadow:0 8px 16px #00000012}
+  .nav a{display:block;width:100%;padding:12px 4px;border-bottom:1px solid var(--line)}
+  .hero{min-height:420px;background-position:center}
+  .hero-content{padding:48px 0}
+  section{padding:48px 0}
+  .stats{padding:20px 0;gap:8px}
+  .stats strong{font-size:24px}
+  .section-head{align-items:flex-start}
+  .section-head>.btn{flex-shrink:0}
+  .grid{gap:14px}
+  .card{min-width:0}
+  .card img{display:block;width:100%}
+  .card-foot{flex-wrap:wrap}
+  .smallbtn{min-height:38px}
+  .art-note{padding:17px}
+  .story{gap:20px}
+  .story h2{font-size:30px}
+  .how-grid{gap:12px}
+  .banner{padding:28px 18px}
+  .footer{padding:32px 0 18px}
+  .modal{padding:19px;width:min(100%,620px)}
+  .modal-back{padding:10px}
+  .field input,.field select,.field textarea{font-size:16px;min-height:44px}
+  .field textarea{min-height:90px}
+  .btn{min-height:42px}
+}
+@media(max-width:520px){
+  .wrap{width:calc(100% - 28px)}
+  .topline{font-size:10px;line-height:1.4;padding:7px 10px}
+  .headrow{min-height:64px}
+  .brand strong{font-size:12px}
+  .brand small{font-size:7px;letter-spacing:1px}
+  .logo{width:36px;height:36px;flex-basis:36px;font-size:11px}
+  .hero{min-height:390px;background-position:58% center}
+  .hero-content{padding:42px 0}
+  .eyebrow{font-size:9px;letter-spacing:2px}
+  .hero h1{font-size:clamp(34px,10vw,46px);margin:14px 0}
+  .hero p{font-size:14px;line-height:1.6}
+  .hero-buttons{gap:9px;margin-top:20px}
+  .hero-buttons .btn{flex:1 1 145px;padding:11px 12px;font-size:12px}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));padding:17px 0}
+  .stats strong{font-size:20px}
+  .stats span{font-size:9px;line-height:1.3;display:block}
+  section{padding:38px 0}
+  .section-head{gap:12px;margin-bottom:19px}
+  .section-head h2{font-size:27px}
+  .section-head p{font-size:12px}
+  .section-head>.btn{width:100%}
+  .filters{gap:6px}
+  .filter{padding:8px 12px;font-size:11px}
+  .grid{grid-template-columns:1fr;gap:14px}
+  .card{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:stretch}
+  .card img{height:100%;min-height:150px;max-height:190px;object-fit:cover}
+  .card-body{padding:12px;min-width:0}
+  .card h3{font-size:16px;overflow-wrap:anywhere}
+  .card p{font-size:11px;line-height:1.45}
+  .card-foot{align-items:flex-start;flex-direction:column;gap:7px}
+  .smallbtn{width:100%;padding:9px 8px;font-size:11px}
+  .art-note{gap:12px}
+  .art-note .btn{width:100%}
+  .story img{height:210px}
+  .story h2{font-size:28px}
+  .how-grid{grid-template-columns:1fr}
+  .how{padding:17px}
+  .banner h2{font-size:25px}
+  .footer-grid{grid-template-columns:1fr;gap:15px}
+  .footer-grid>div:first-child{grid-column:auto}
+  .copyright{font-size:10px;line-height:1.5}
+  .modal{padding:16px;border-radius:11px;max-height:94vh}
+  .modal-head h2{font-size:21px}
+  .formgrid{grid-template-columns:minmax(0,1fr);gap:11px}
+  .field.full{grid-column:auto}
+  .formgrid .field{min-width:0}
+  .modal .btn{width:100%}
+  .paybox{font-size:11px;line-height:1.55}
+  .toast{width:calc(100% - 28px);bottom:12px;font-size:12px}
+}
+@media(max-width:360px){
+  .wrap{width:calc(100% - 22px)}
+  .brand strong{font-size:10px}
+  .brand small{font-size:6px}
+  .hero h1{font-size:32px}
+  .card{grid-template-columns:94px minmax(0,1fr)}
+  .card img{min-height:160px}
+  .stats strong{font-size:18px}
+}
+
+
+.public-lightbox{position:fixed;inset:0;z-index:120;background:rgba(8,15,11,.94);display:none;align-items:center;justify-content:center;padding:22px}
+.public-lightbox.show{display:flex}.public-lightbox-inner{position:relative;width:min(1100px,100%);height:min(88vh,850px);display:flex;align-items:center;justify-content:center}
+.public-lightbox-img{display:block;max-width:100%;max-height:100%;object-fit:contain;border-radius:5px;box-shadow:0 8px 35px #0008}
+.public-lightbox-close,.public-lightbox-nav{position:absolute;border:0;background:#ffffffdf;color:#183829;border-radius:50%;display:grid;place-items:center;cursor:pointer;z-index:2}
+.public-lightbox-close{right:0;top:0;width:42px;height:42px;font-size:27px}.public-lightbox-nav{top:50%;transform:translateY(-50%);width:48px;height:48px;font-size:30px}
+.public-lightbox-prev{left:8px}.public-lightbox-next{right:8px}.public-lightbox-count{position:absolute;bottom:0;left:50%;transform:translateX(-50%);background:#0009;color:white;border-radius:20px;padding:6px 13px;font-size:13px}
+.card>img{cursor:zoom-in}
+@media(max-width:520px){.public-lightbox{padding:8px}.public-lightbox-inner{height:86vh}.public-lightbox-nav{width:40px;height:40px;font-size:25px}.public-lightbox-prev{left:2px}.public-lightbox-next{right:2px}.public-lightbox-close{right:2px;top:2px}}
+
+</style>
+</head>
+<body>
+<div class="topline">Lan tỏa sáng tạo học đường · Kết nối sản vật quê hương · Khám phá ATK Định Hóa</div>
+<header class="header"><div class="wrap headrow">
+<a class="brand" href="#"><span class="logo">ATK</span><span><strong>ATK ART & TRAVEL</strong><small>ART · CULTURE · COMMUNITY</small></span></a>
+<nav class="nav" id="nav"><a href="#art">Tranh học sinh</a><a href="#local">Sản vật địa phương</a><a href="#story">Câu chuyện ATK</a><a href="#how">Cách đặt hàng</a></nav>
+<div class="head-actions"><button class="iconbtn desktop" onclick="openCart()">🛒 Giỏ hàng <span id="cartCount">0</span></button><button class="btn desktop" onclick="openSubmit('product')">Đăng sản phẩm</button><button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-content"><div class="eyebrow">KHÁM PHÁ VẺ ĐẸP ATK ĐỊNH HÓA</div><h1>Chạm vào bản sắc.<br><span style="color:#e7c88e">Lan tỏa yêu thương.</span></h1><p>Nơi những nét vẽ học trò kể chuyện quê hương, nơi sản vật địa phương tìm thấy những người yêu mến và nơi du khách khám phá vẻ đẹp ATK.</p><div class="hero-buttons"><a class="btn" href="#art">Khám phá tranh vẽ</a><a class="btn outline" href="#local">Sản vật quê hương</a></div></div></section>
+<div class="wrap"><div class="stats"><div><strong>01</strong><span>Nghệ thuật học đường</span></div><div><strong>02</strong><span>Sản vật quê hương</span></div><div><strong>03</strong><span>Di sản văn hóa</span></div></div></div>
+<section id="art"><div class="wrap"><div class="section-head"><div><div class="eyebrow dark">GÓC SÁNG TẠO HỌC ĐƯỜNG</div><h2>ATK Art Gallery</h2><p>Mỗi bức tranh là một câu chuyện về quê hương.</p></div><button class="btn light" onclick="openSubmit('art')">＋ Gửi tranh của bạn</button></div>
+<div class="filters"><button class="filter active" onclick="filterArt('all',this)">Tất cả</button><button class="filter" onclick="filterArt('landscape',this)">Phong cảnh</button><button class="filter" onclick="filterArt('culture',this)">Văn hóa</button><button class="filter" onclick="filterArt('history',this)">Lịch sử</button></div>
+<div class="grid" id="artGrid"></div><p class="hint" style="margin-top:13px">Ảnh hiện tại chỉ để minh họa bố cục. Khi triển khai chính thức, thay bằng tranh thật của học sinh; chỉ sử dụng, in ấn hoặc khai thác tác phẩm khi có sự đồng ý phù hợp.</p>
+<div class="art-note"><div><b>Bạn là học sinh và có tranh về quê hương?</b><p>Gửi tác phẩm để được giới thiệu trong không gian nghệ thuật ATK.</p></div><button class="btn" onclick="openSubmit('art')">Gửi tranh tham gia</button></div></div></section>
+<section class="local-bg" id="local"><div class="wrap"><div class="section-head"><div><div class="eyebrow dark">TỪ BÀN TAY NGƯỜI DÂN</div><h2>Sản vật quê hương</h2><p>Khám phá sản phẩm và kết nối trực tiếp với người sản xuất.</p></div><button class="btn light" onclick="openSubmit('product')">＋ Người dân đăng sản phẩm</button></div>
+<div class="grid" id="productGrid"></div><p class="hint" style="margin-top:13px">Danh mục được cập nhật từ dữ liệu đã được quản trị viên duyệt. Giá và tình trạng hàng cần được người bán xác nhận trước khi đặt mua.</p></div></section>
+<section id="story"><div class="wrap story"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1000" alt="Thiên nhiên vùng núi"><div><div class="eyebrow dark">ĐẤT VÀ NGƯỜI</div><h2>Mỗi vùng đất,<br>một câu chuyện.</h2><p>ATK Định Hóa không chỉ là một địa danh lịch sử. Đó còn là thiên nhiên, văn hóa, con người và những câu chuyện được tiếp nối qua nhiều thế hệ.</p><p>Chúng tôi mong muốn để học sinh và người dân địa phương trở thành những người kể chuyện, cùng giới thiệu quê hương bằng góc nhìn chân thực và sáng tạo.</p><a href="#how" class="btn">Tìm hiểu cách tham gia</a></div></div></section>
+<section id="how" class="local-bg"><div class="wrap"><div class="section-head"><div><div class="eyebrow dark">KẾT NỐI MINH BẠCH</div><h2>Cách đặt hàng & giao nhận</h2><p>Website hỗ trợ kết nối; người bán trực tiếp xác nhận đơn, giá và thời gian giao hàng.</p></div></div>
+<div class="how-grid"><div class="how"><b>01</b><h3>Chọn sản phẩm</h3><p>Khách hàng chọn sản phẩm, số lượng và gửi thông tin liên hệ qua biểu mẫu đặt hàng.</p></div><div class="how"><b>02</b><h3>Xác nhận với người bán</h3><p>Người bán xác nhận tồn kho, giá cuối cùng, phí vận chuyển và thời gian giao dự kiến.</p></div><div class="how"><b>03</b><h3>Thanh toán & nhận hàng</h3><p>Hai bên thống nhất COD hoặc chuyển khoản trực tiếp. Người bán đóng gói và gửi hàng.</p></div></div>
+<div class="paybox"><b>Phương thức thanh toán dự kiến</b><br>• Thanh toán khi nhận hàng (COD), nếu người bán/đơn vị vận chuyển hỗ trợ.<br>• Chuyển khoản trực tiếp cho người bán sau khi xác nhận đơn.<br><span class="hint">Không chuyển khoản vào tài khoản chưa được xác minh. Website demo chưa tích hợp cổng thanh toán và chưa thu tiền.</span></div>
+<div class="paybox"><b>Vận chuyển dự kiến</b><br>• Nhận trực tiếp tại điểm hẹn hoặc cơ sở người bán.<br>• Giao hàng qua đơn vị vận chuyển do người bán và khách hàng thống nhất.<br>• Phí vận chuyển, thời gian giao và chính sách đổi trả cần được xác nhận trước khi chốt đơn.</div></div></section>
+<section><div class="wrap"><div class="banner"><h2>Cùng chúng tôi lan tỏa</h2><p>Một bức tranh, một sản phẩm, một câu chuyện – mỗi đóng góp đều làm quê hương được biết đến nhiều hơn.</p><button class="btn" style="background:#fff;color:var(--green)" onclick="openSubmit('join')">Tham gia cộng đồng</button></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><div class="brand"><span class="logo">ATK</span><span><strong style="color:white">ATK ART & TRAVEL</strong><small style="color:#c6d2c9">ART · CULTURE · COMMUNITY</small></span></div><p>Nền tảng cộng đồng kết nối nghệ thuật học đường, sản phẩm địa phương và du lịch ATK Định Hóa.</p></div><div><h4>Khám phá</h4><p><a href="#art">Tranh học sinh</a></p><p><a href="#local">Sản vật quê hương</a></p><p><a href="#story">Câu chuyện ATK</a></p></div><div><h4>Kết nối</h4><p>Email: <span class="config-email">[Email dự án]</span></p><p>Địa chỉ: Định Hóa, Thái Nguyên</p><p>Đăng ký giới thiệu sản phẩm</p><p><a id="adminLink" class="admin-link" href="#" target="_blank" rel="noopener">Quản trị viên</a></p></div></div><div class="copyright">© 2026 ATK Art & Travel · Dự án kết nối cộng đồng. Thông tin sản phẩm và đơn hàng cần được người bán xác nhận.</div></div></footer>
+<iframe name="atkOrderFrame" id="atkOrderFrame" style="display:none"></iframe><div class="modal-back" id="modalBack" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modal-head"><h2 id="modalTitle">Thông tin</h2><button class="close" onclick="closeModal()">×</button></div><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
+<div class="public-lightbox" id="publicLightbox" onclick="if(event.target===this)closePublicGallery()">
+ <div class="public-lightbox-inner">
+  <button class="public-lightbox-close" type="button" onclick="closePublicGallery()">×</button>
+  <button class="public-lightbox-nav public-lightbox-prev" id="publicGalleryPrev" type="button" onclick="stepPublicGallery(-1)">‹</button>
+  <img class="public-lightbox-img" id="publicGalleryImage" alt="Ảnh xem lớn">
+  <button class="public-lightbox-nav public-lightbox-next" id="publicGalleryNext" type="button" onclick="stepPublicGallery(1)">›</button>
+  <div class="public-lightbox-count" id="publicGalleryCount"></div>
+ </div>
+</div>
+<script>
+/* ==========================================================
+   DỮ LIỆU WEBSITE
+   Dữ liệu tranh và sản phẩm được tải từ Google Sheets sau khi Admin duyệt.
+   Không sử dụng dữ liệu minh họa hoặc dữ liệu lưu cũ trong trình duyệt.
+========================================================== */
+// DÁN URL WEB APP APPS SCRIPT SAU KHI DEPLOY VÀO DÒNG DƯỚI.
+const ATK_API_URL = 'https://script.google.com/macros/s/AKfycbyY-wQIyoFoVjy_SBjRo_Wrkn-3WH0X0WalSKTW4AIIKeP2fmlwKCfwAL3_CEO3c7iP/exec';
+const ATK_API_READY = /^https:\/\/script\.google\.com\/macros\/s\//.test(ATK_API_URL);
+const adminLink = document.getElementById('adminLink');
+if (adminLink && ATK_API_READY) adminLink.href = ATK_API_URL + '?mode=admin';
+else if (adminLink) adminLink.style.display = 'none';
+let atkOrderFrameReady = false;
+let atkPendingOrderCallback = null;
+// Không còn dữ liệu minh họa. Trang chủ chỉ hiển thị dữ liệu đã được Admin duyệt từ Google Sheets.
+let artworks=[];
+let products=[];
+// Xóa dữ liệu demo cũ từng lưu trong trình duyệt (nếu có).
+try { localStorage.removeItem('atk_artworks'); localStorage.removeItem('atk_products'); } catch(e) {}
+const cart=[];
+const money=n=>n?new Intl.NumberFormat('vi-VN').format(n)+' đ':'Liên hệ báo giá';
+function escapeHTML(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function getPublicImages(item){
+ const candidates=[item?.images,item?.imageUrls,item?.imageUrl,item?.image];
+ let list=[];
+ for(const raw of candidates){
+  if(Array.isArray(raw)){list=raw; if(list.length)break;}
+  else if(typeof raw==='string'&&raw.trim()){
+   const value=raw.trim();
+   try{const parsed=JSON.parse(value);if(Array.isArray(parsed)){list=parsed;if(list.length)break;}else if(typeof parsed==='string'){list=[parsed];break;}}
+   catch(e){if(/^https?:\/\//i.test(value)){list=[value];break;} }
+  }
+ }
+ return [...new Set(list.map(v=>typeof v==='string'?v:(v?.url||v?.imageUrl||v?.src||'')).map(v=>String(v||'').trim()).filter(Boolean))];
+}
+function publicImageUrl(url){
+ const value=String(url||'').trim();
+ const m=value.match(/(?:[?&]id=|\/file\/d\/|\/d\/)([A-Za-z0-9_-]{15,})/);
+ return /drive\.google\.com/.test(value)&&m?'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w1600':value;
+}
+let publicGalleryImages=[],publicGalleryIndex=0;
+function openPublicGallery(kind,encodedId,index){
+ const id=decodeURIComponent(encodedId),source=kind==='art'?artworks:products;
+ const item=source.find(x=>String(x.id)===String(id));if(!item)return;
+ publicGalleryImages=getPublicImages(item).map(publicImageUrl);if(!publicGalleryImages.length)return;
+ publicGalleryIndex=Math.max(0,Math.min(Number(index)||0,publicGalleryImages.length-1));
+ renderPublicGallery();document.getElementById('publicLightbox').classList.add('show');document.body.style.overflow='hidden';
+}
+function renderPublicGallery(){
+ document.getElementById('publicGalleryImage').src=publicGalleryImages[publicGalleryIndex];
+ document.getElementById('publicGalleryCount').textContent=(publicGalleryIndex+1)+' / '+publicGalleryImages.length;
+ const multi=publicGalleryImages.length>1;
+ document.getElementById('publicGalleryPrev').style.display=multi?'grid':'none';
+ document.getElementById('publicGalleryNext').style.display=multi?'grid':'none';
+}
+function stepPublicGallery(direction){if(publicGalleryImages.length<2)return;publicGalleryIndex=(publicGalleryIndex+direction+publicGalleryImages.length)%publicGalleryImages.length;renderPublicGallery()}
+function closePublicGallery(){document.getElementById('publicLightbox').classList.remove('show');document.getElementById('publicGalleryImage').src='';document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{const box=document.getElementById('publicLightbox');if(!box?.classList.contains('show'))return;if(e.key==='Escape')closePublicGallery();if(e.key==='ArrowLeft')stepPublicGallery(-1);if(e.key==='ArrowRight')stepPublicGallery(1)});
+function renderArt(filter='all'){
+ const grid=document.getElementById('artGrid'); if(!grid)return;
+ const list=artworks.filter(x=>filter==='all'||x.category===filter);
+ grid.innerHTML=list.map(x=>{const sold=x.saleStatus==='Đã bán';return `<article class="card"><img src="${escapeHTML(publicImageUrl(getPublicImages(x)[0]||x.image))}" alt="${escapeHTML(x.title)}" onclick="openPublicGallery('art','${encodeURIComponent(String(x.id))}',0)" title="Bấm để xem ảnh lớn và chuyển ảnh"><div class="card-body"><span class="tag">${escapeHTML(x.label||'Tranh học sinh')}</span> ${sold?'<span class="tag" style="background:#f8e8e6;color:#9b3028">Đã bán</span>':x.saleStatus==='Trưng bày'?'<span class="tag">Trưng bày</span>':''}<h3>${escapeHTML(x.title)}</h3><p>${escapeHTML(x.author||'Tác giả học sinh')} ${x.className?' · '+escapeHTML(x.className):''}</p>${x.dimensions?`<p class="hint">Kích thước: ${escapeHTML(x.dimensions)}</p>`:''}<p>${escapeHTML(x.description||'Tác phẩm sáng tạo về quê hương.')}</p><div class="card-foot"><span class="price">${Number(x.price)>0?money(Number(x.price)):(sold?'Đã bán':'Liên hệ báo giá')}</span><button class="smallbtn" onclick="showArt('${escapeHTML(x.id)}')">Xem câu chuyện</button><button class="smallbtn" ${sold||x.saleStatus==='Trưng bày'||x.saleStatus==='Không bán'?'disabled':''} onclick="orderArtwork('${escapeHTML(x.id)}')">${sold?'Đã bán':x.saleStatus==='Trưng bày'?'Chỉ trưng bày':'Đặt tranh / đặt in'}</button></div></div></article>`}).join('')||'<div class="empty">Chưa có tác phẩm trong danh mục này.</div>';
+}
+function renderProducts(){
+ const grid=document.getElementById('productGrid');if(!grid)return;
+ grid.innerHTML=products.map(x=>`<article class="card"><img src="${escapeHTML(publicImageUrl(getPublicImages(x)[0]||x.image))}" alt="${escapeHTML(x.name)}" onclick="openPublicGallery('product','${encodeURIComponent(String(x.id))}',0)" title="Bấm để xem ảnh lớn và chuyển ảnh"><div class="card-body"><span class="tag">${escapeHTML(x.category||'Sản phẩm địa phương')}</span><h3>${escapeHTML(x.name)}</h3><p>${escapeHTML(x.description||'Sản phẩm địa phương.')}</p><p class="hint">Người giới thiệu: ${escapeHTML(x.seller||'Đang cập nhật')}</p><div class="card-foot"><span class="price">${x.price?money(x.price)+' / '+escapeHTML(x.unit||'sản phẩm'):'Liên hệ báo giá'}</span><button class="smallbtn" onclick="addToCart('${escapeHTML(x.id)}')">Quan tâm / Đặt mua</button></div></div></article>`).join('')||'<div class="empty">Chưa có sản phẩm. Hãy gửi thông tin để tham gia.</div>';
+}
+function filterArt(cat,btn){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderArt(cat)}
+function showArt(id){const x=artworks.find(a=>a.id===id);if(!x)return;openModal(x.title,`<img src="${escapeHTML(publicImageUrl(getPublicImages(x)[0]||x.image))}" alt="" style="width:100%;max-height:250px;object-fit:cover;border-radius:8px"><p><b>Tác giả:</b> ${escapeHTML(x.author||'Đang cập nhật')}</p><p>${escapeHTML(x.story||x.description||'')}</p><p class="hint">Thông tin tác giả học sinh chỉ công khai khi đã có sự đồng ý phù hợp của học sinh và phụ huynh.</p>`)}
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',3300)}
+function openModal(title,content){document.getElementById('modalTitle').textContent=title;document.getElementById('modalContent').innerHTML=content;document.getElementById('modalBack').classList.add('show')}
+function closeModal(){document.getElementById('modalBack').classList.remove('show')}
+function openSubmit(kind){selectedKind=kind;const title=kind==='art'?'Gửi tranh học sinh':kind==='product'?'Đăng sản phẩm địa phương':'Tham gia cộng đồng';openModal(title,`
+<form onsubmit="submitInterest(event)">
+<div class="formgrid">
+<div class="field"><label>Họ và tên *</label><input required name="name" placeholder="Họ tên người gửi"></div>
+<div class="field"><label>Số điện thoại *</label><input required name="phone" type="tel" placeholder="Số điện thoại"></div>
+<div class="field"><label>Email (nếu có)</label><input name="email" type="email" placeholder="Email"></div>
+<div class="field"><label>${kind==='art'?'Trường / lớp':kind==='product'?'Hộ/cơ sở sản xuất':'Vai trò tham gia'}</label><input name="group" placeholder="Thông tin"></div>
+<div class="field full"><label>${kind==='art'?'Tên tác phẩm':kind==='product'?'Tên sản phẩm':'Nội dung đóng góp'}</label><input name="item" required placeholder="Nhập tên"></div>
+${kind==='product'?'<div class="field"><label>Danh mục sản phẩm *</label><select name="category" required><option value="Chè & nông sản">Chè & nông sản</option><option value="Đặc sản địa phương">Đặc sản địa phương</option><option value="Nông sản theo mùa">Nông sản theo mùa</option><option value="Thủ công / quà lưu niệm">Thủ công / quà lưu niệm</option><option value="Dịch vụ / trải nghiệm">Dịch vụ / trải nghiệm</option><option value="Khác">Khác</option></select></div><div class="field"><label>Giá dự kiến (VNĐ)</label><input name="price" type="number" min="0" placeholder="Ví dụ: 95000"></div><div class="field"><label>Đơn vị bán</label><input name="unit" placeholder="Gói 500g, chai 500ml..."></div>':''}
+<div class="field full"><label>Giới thiệu / mô tả *</label><textarea name="note" required placeholder="Mô tả sản phẩm, nguồn gốc, cách sử dụng, quy cách đóng gói..."></textarea></div>
+<div class="field full"><label>Ảnh sản phẩm / tác phẩm (tối đa 4 ảnh)</label><input id="submissionImages" name="imageFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple onchange="previewSubmissionImages(this)"><div id="submissionPreview" class="hint" style="margin-top:4px"></div><span class="hint">Chọn tối đa 4 ảnh JPG, PNG hoặc WEBP; mỗi ảnh không quá 3,5 MB. Có thể chọn nhiều ảnh cùng lúc. Hoặc dán liên kết ảnh ở ô bên dưới.</span><input name="filelink" type="url" placeholder="Liên kết ảnh (không bắt buộc nếu đã chọn tệp)"></div>
+</div><p class="hint">Thông tin sẽ được gửi về hệ thống quản trị và ở trạng thái Chờ duyệt. Sản phẩm chỉ xuất hiện công khai sau khi quản trị viên kiểm tra và duyệt. Với tranh học sinh, cần có sự đồng ý của tác giả và phụ huynh/người giám hộ trước khi công khai hoặc khai thác.</p><button class="btn" type="submit">Gửi đăng ký để xét duyệt</button></form>`)}
+let selectedKind='product';
+function postToAtkBackend(payload, onSuccess){
+ if(!ATK_API_READY){
+   toast('Chưa cấu hình Apps Script. Hãy dán URL Web App vào biến ATK_API_URL trong index.html.');
+   return;
+ }
+ const frame=document.getElementById('atkOrderFrame');
+ const form=document.createElement('form');
+ form.method='POST';form.action=ATK_API_URL;form.target='atkOrderFrame';
+ const input=document.createElement('input');input.type='hidden';input.name='payload';input.value=JSON.stringify(payload);
+ form.appendChild(input);document.body.appendChild(form);
+ atkPendingOrderCallback=onSuccess||null;
+ form.submit();form.remove();
+}
+window.addEventListener('message',function(ev){
+ if(ev.source!==document.getElementById('atkOrderFrame').contentWindow)return;
+ const d=ev.data||{};
+ if(d.atkOrderResult){
+   if(d.ok){if(atkPendingOrderCallback)atkPendingOrderCallback(d);toast(d.message||'Đã gửi thông tin thành công.');}
+   else toast(d.message||'Không thể gửi thông tin. Vui lòng thử lại.');
+   atkPendingOrderCallback=null;
+ }
+});
+function previewSubmissionImages(input){
+ const files=[...(input.files||[])];
+ if(files.length>4){toast('Bạn chỉ được chọn tối đa 4 ảnh cho một sản phẩm hoặc tác phẩm.');input.value='';document.getElementById('submissionPreview').textContent='';return;}
+ const bad=files.find(f=>!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>3.5*1024*1024);
+ if(bad){toast('Mỗi ảnh phải là JPG, PNG hoặc WEBP và không quá 3,5 MB.');input.value='';document.getElementById('submissionPreview').textContent='';return;}
+ document.getElementById('submissionPreview').textContent=files.length?`Đã chọn ${files.length}/4 ảnh: `+files.map(f=>f.name).join(' · '):'';
+}
+function readImageAsBase64(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve({base64:String(reader.result).split(',')[1],mimeType:file.type});reader.onerror=()=>reject(new Error('Không đọc được ảnh: '+file.name));reader.readAsDataURL(file);});}
+async function submitInterest(e){
+ e.preventDefault();
+ const form=e.target; const d=Object.fromEntries(new FormData(form).entries());
+ const files=[...(form.querySelector('input[type="file"]')?.files||[])];
+ delete d.imageFiles;
+ const payload={action:'submission',kind:selectedKind,data:d,images:[]};
+ if(files.length>4){toast('Bạn chỉ được gửi tối đa 4 ảnh.');return;}
+ for(const file of files){
+   if(!['image/jpeg','image/png','image/webp'].includes(file.type)){toast('Ảnh phải là JPG, PNG hoặc WEBP.');return;}
+   if(file.size>3.5*1024*1024){toast('Mỗi ảnh không được vượt quá 3,5 MB.');return;}
+ }
+ try{payload.images=await Promise.all(files.map(readImageAsBase64));}
+ catch(err){toast(err.message);return;}
+ const submitBtn=form.querySelector('button[type="submit"]'); if(submitBtn){submitBtn.disabled=true;submitBtn.textContent='Đang gửi...';}
+ postToAtkBackend(payload,()=>{closeModal();});
+}
+function orderArtwork(id){
+ const x=artworks.find(a=>a.id===id);if(!x)return;if(x.saleStatus==='Đã bán'||x.saleStatus==='Trưng bày'||x.saleStatus==='Không bán'){toast(x.saleStatus==='Đã bán'?'Tác phẩm này đã bán.':'Tác phẩm này hiện không mở bán.');return;}
+ openModal('Đặt mua tranh / sản phẩm in',`
+ <div style="display:flex;gap:13px;align-items:center;margin-bottom:14px">
+  <img src="${escapeHTML(publicImageUrl(getPublicImages(x)[0]||x.image))}" alt="" style="width:105px;height:90px;object-fit:cover;border-radius:8px">
+  <div><b>${escapeHTML(x.title)}</b><p class="hint" style="margin:4px 0">Tác giả: ${escapeHTML(x.author||'Đang cập nhật')}</p><span class="tag">Mã tranh: ${escapeHTML(x.id)}</span></div>
+ </div>
+ <form onsubmit="submitArtworkOrder(event,'${escapeHTML(x.id)}')">
+  <div class="formgrid">
+   <div class="field full"><label>Bạn muốn đặt hình thức nào? *</label><select name="format" required><option value="Bưu thiếp in tranh">Bưu thiếp in tranh</option><option value="Poster / tranh treo tường">Poster / tranh treo tường</option><option value="Tranh in đóng khung">Tranh in đóng khung</option><option value="Túi vải / quà lưu niệm in tranh">Túi vải / quà lưu niệm in tranh</option><option value="Xin liên hệ để tư vấn">Tôi muốn được tư vấn trước</option></select></div>
+   <div class="field"><label>Số lượng *</label><input name="qty" type="number" min="1" value="1" required></div><div class="field"><label>Giá dự kiến (nếu đã biết)</label><input name="unitPrice" type="number" min="0" placeholder="Để trống nếu cần báo giá"></div>
+   <div class="field"><label>Họ và tên *</label><input name="name" required></div>
+   <div class="field"><label>Số điện thoại *</label><input name="phone" required type="tel"></div>
+   <div class="field"><label>Email (nếu có)</label><input name="email" type="email"></div>
+   <div class="field full"><label>Địa chỉ nhận hàng / ghi chú</label><textarea name="address" placeholder="Địa chỉ, yêu cầu kích thước hoặc lời nhắn..."></textarea></div>
+   <div class="field"><label>Hình thức thanh toán mong muốn</label><select name="payment"><option>Trao đổi và xác nhận sau</option><option>COD nếu có hỗ trợ</option><option>Chuyển khoản sau khi xác nhận</option><option>Nhận trực tiếp</option></select></div>
+   <div class="field"><label>Hình thức nhận</label><select name="shipping"><option>Giao hàng qua đơn vị vận chuyển</option><option>Nhận trực tiếp tại điểm hẹn</option><option>Trao đổi sau</option></select></div>
+  </div>
+  <div class="paybox"><b>Lưu ý về quyền tác giả</b><br>Đây là yêu cầu đặt sản phẩm tái hiện từ tranh, không mặc định là mua bản gốc. Việc in ấn/chế tác chỉ thực hiện sau khi có sự đồng ý của tác giả học sinh và phụ huynh/người giám hộ, đồng thời thống nhất quyền lợi của tác giả.</div>
+  <p class="hint">Bản demo chỉ lưu yêu cầu trên trình duyệt, chưa gửi đến nhà trường/người bán và chưa thu tiền. Giá, phí vận chuyển và thời gian giao sẽ được xác nhận trước khi chốt.</p>
+  <button class="btn" type="submit">Gửi yêu cầu đặt tranh</button>
+ </form>`);
+}
+function submitArtworkOrder(e,id){
+ e.preventDefault();
+ const x=artworks.find(a=>a.id===id);const d=Object.fromEntries(new FormData(e.target).entries());
+ const unitPrice=Number(d.unitPrice||0);
+ const qty=Math.max(1,Number(d.qty||1));
+ const payload={
+  action:'order',
+  customer:{name:d.name,phone:d.phone,email:d.email,address:d.address},
+  items:[{itemType:'artwork',itemId:id,name:x?.title||'Tranh học sinh',variant:d.format,quantity:qty,unitPrice:unitPrice}],
+  paymentMethod:d.payment,shippingMethod:d.shipping,note:'Yêu cầu đặt tranh. Cần xác nhận quyền tác giả và báo giá trước khi thực hiện.',
+  source:'Website - đặt tranh'
+ };
+ postToAtkBackend(payload,()=>{closeModal();});
+}
+function addToCart(id){const x=products.find(p=>p.id===id);if(!x)return;let c=cart.find(i=>i.id===id);if(c)c.qty++;else cart.push({id,name:x.name,price:x.price,qty:1});document.getElementById('cartCount').textContent=cart.reduce((a,b)=>a+b.qty,0);openCart()}
+function openCart(){let content=cart.length?cart.map((x,i)=>`<div class="cartline"><div><b>${escapeHTML(x.name)}</b><div class="hint">${x.price?money(x.price):'Giá do người bán xác nhận'}</div></div><div class="cartqty"><button onclick="changeQty(${i},-1)">−</button>${x.qty}<button onclick="changeQty(${i},1)">+</button></div></div>`).join(''):'<div class="empty">Danh sách đang trống. Hãy chọn sản phẩm bạn quan tâm.</div>';openModal('Danh sách sản phẩm quan tâm',content+(cart.length?`<p class="hint">Giá hiển thị chỉ là giá tham khảo mẫu. Người bán xác nhận giá cuối cùng, phí vận chuyển và tình trạng hàng trước khi chốt đơn.</p><button class="btn" onclick="checkout()">Gửi yêu cầu đặt hàng</button>`:''))}
+function changeQty(i,d){cart[i].qty+=d;if(cart[i].qty<=0)cart.splice(i,1);document.getElementById('cartCount').textContent=cart.reduce((a,b)=>a+b.qty,0);openCart()}
+function checkout(){
+ if(!cart.length){toast('Giỏ hàng đang trống.');return;}
+ const items=cart.map(x=>`${x.name} x ${x.qty}`).join('; ');
+ openModal('Gửi yêu cầu đặt hàng',`<form onsubmit="submitOrder(event)"><div class="formgrid"><div class="field"><label>Họ tên *</label><input name="name" required></div><div class="field"><label>Số điện thoại *</label><input name="phone" required type="tel"></div><div class="field"><label>Email</label><input name="email" type="email"></div><div class="field full"><label>Địa chỉ nhận hàng *</label><textarea name="address" required></textarea></div><div class="field"><label>Thanh toán</label><select name="payment"><option>COD - nếu người bán/đơn vị vận chuyển hỗ trợ</option><option>Chuyển khoản trực tiếp cho người bán sau xác nhận</option><option>Nhận trực tiếp và thanh toán</option></select></div><div class="field"><label>Nhận hàng</label><select name="shipping"><option>Giao qua đơn vị vận chuyển</option><option>Nhận trực tiếp / hẹn điểm nhận</option><option>Trao đổi sau</option></select></div><div class="field full"><label>Ghi chú</label><textarea name="note"></textarea></div></div><div class="paybox"><b>Sản phẩm:</b> ${escapeHTML(items)}<br>Người bán sẽ xác nhận giá, phí ship, thời gian giao và phương thức thanh toán.</div><p class="hint">Đơn hàng được lưu trên hệ thống sau khi gửi thành công. Chưa phát sinh thanh toán cho đến khi người bán xác nhận.</p><button class="btn">Gửi yêu cầu đặt hàng</button></form>`);
+}
+function submitOrder(e){
+ e.preventDefault();const d=Object.fromEntries(new FormData(e.target).entries());
+ const lines=cart.map(x=>({itemType:'product',itemId:x.id,name:x.name,quantity:x.qty,unitPrice:Number(x.price)||0}));
+ const payload={action:'order',customer:{name:d.name,phone:d.phone,email:d.email,address:d.address},items:lines,paymentMethod:d.payment,shippingMethod:d.shipping,note:d.note||'',source:'Website - giỏ hàng'};
+ postToAtkBackend(payload,()=>{cart.length=0;document.getElementById('cartCount').textContent='0';closeModal();});
+}
+document.getElementById('nav').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+function loadPublicData(kind){
+ if(!ATK_API_READY)return;
+ const cb='atkCb_'+kind+'_'+Date.now();
+ window[cb]=data=>{
+  try{
+   // API chuẩn trả về mảng; hỗ trợ thêm một số dạng bọc dữ liệu phổ biến.
+   const rows=Array.isArray(data)?data:(Array.isArray(data?.data)?data.data:(Array.isArray(data?.items)?data.items:[]));
+   const clean=rows.filter(x=>x && typeof x==='object').map(x=>{
+    let imgs=getPublicImages(x);
+    if(!imgs.length&&x.image) imgs=[x.image];
+    return {...x,images:imgs,imageUrls:imgs,image:imgs[0]||x.image||''};
+   });
+   if(kind==='products'){products=clean;renderProducts();}
+   if(kind==='artworks'){artworks=clean;renderArt();}
+  }catch(err){console.error('Không đọc được dữ liệu công khai '+kind,err);}
+  finally{delete window[cb];script.remove();}
+ };
+ const script=document.createElement('script');
+ script.src=ATK_API_URL+'?action='+kind+'&callback='+cb+'&_='+Date.now();
+ script.onerror=()=>{delete window[cb];script.remove();};
+ document.body.appendChild(script);
+}
+renderArt();renderProducts();
+loadPublicData('products');loadPublicData('artworks');
+</script>
+</body></html>
